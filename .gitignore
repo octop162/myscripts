@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# html
+bookmarks*.html
+
+# srcディレクトリ内の全ファイルを無視（.keepを除く）
+src/*
+!src/.keep
+
+# destディレクトリ内の全ファイルを無視（.keepを除く）
+dest/*
+!dest/.keep
